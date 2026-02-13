@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculator</title>
+  </head>
+  <body>
+    <h1>Project Using BOM</h1>
+    <script>
+      let option = prompt(
+        "Choose an option: 1. Basic Arithmetic Operators, 2.Currency Conversion, 3. Weight Conversion, 4. Temperature Conversion",
+      );
+
+      switch (option) {
+        case "1":
+          let num1 = parseFloat(prompt("Enter first number:"));
+          let num2 = parseFloat(prompt("Enter second number:"));
+          let operation = prompt("Enter operation => +, -, *, /, %");
+
+          let result;
+
+          if (operation === "+") result = num1 + num2;
+          else if (operation === "-") result = num1 - num2;
+          else if (operation === "*") result = num1 * num2;
+          else if (operation === "/") result = num1 / num2;
+          else if (operation === "%") result = num1 % num2;
+          else result = "Invalid operation";
+
+          alert("Result : " + result);
+          breal;
+
+        case "2":
+          let currencyChoice = prompt(
+            "Choose conversion: 1. Dollar to Rupees, 2. Rupees to Dollar",
+          );
+          let amount = parseFloat(prompt("Enter the amount:"));
+
+          let exchangeRate = 84.08;
+
+          if (currencyChoice === "1") {
+            let result = amount * exchangeRate;
+            alert("Result =" + result + " Rupees");
+          } else if (currencyChoice === "2") {
+            let result = amount / exchangeRate;
+            alert("Result =" + result + " Dollars");
+          } else {
+            alert("Invalid currency choice");
+          }
+          break;
+        case "3":
+          let kg = parseFloat(prompt("Enter the weight in kg"));
+          alert("Result : " + kg * 1000 + " grams");
+          break;
+
+        case "4":
+          let cs = parseFloat(prompt("Enter the temperature in Celsius"));
+          let fahrenheit = (cs * 9) / 5 + 32;
+          alert("Result : " + fahrenheit + " Farenheit");
+
+          break;
+
+        default:
+          alert("Invalid option selected");
+      }
+    </script>
+  </body>
+</html>
